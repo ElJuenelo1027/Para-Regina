@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para Regina</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        background: black; /* Fondo negro */
+        font-family: 'Arial', sans-serif;
+    }
+
+    /* Nombre con brillo */
+    .center-name {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 70px;
+        color: white;
+        font-weight: bold;
+        text-shadow: 
+            0 0 15px #ff00ff,
+            0 0 30px #ff00ff,
+            0 0 60px #ff00ff;
+        animation: glow 2s infinite alternate;
+        z-index: 10;
+    }
+
+    @keyframes glow {
+        from { text-shadow: 0 0 10px #ff00ff, 0 0 20px #ff00ff; }
+        to { text-shadow: 0 0 25px #ff00ff, 0 0 60px #ff00ff; }
+    }
+
+    /* Contenedor del texto animado */
+    .moving-text {
+        position: absolute;
+        white-space: nowrap;
+        top: 10%;
+        font-size: 40px;
+        color: #ffb3ff;
+        animation: moveHorizontal 20s linear infinite; /* Velocidad lenta */
+    }
+
+    /* Texto inferior */
+    .moving-text2 {
+        position: absolute;
+        white-space: nowrap;
+        bottom: 10%;
+        font-size: 40px;
+        color: #b3c6ff;
+        animation: moveHorizontal 25s linear infinite; /* Aún más lento */
+    }
+
+    /* Animación horizontal */
+    @keyframes moveHorizontal {
+        0% { transform: translateX(100%); }
+        100% { transform: translateX(-100%); }
+    }    .orbita {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 500px;
+        height: 500px;
+        transform: translate(-50%, -50%);
+        animation: girar 25s linear infinite; /* velocidad */
+    }
+
+    @keyframes girar {
+        from { transform: translate(-50%, -50%) rotate(0deg); }
+        to   { transform: translate(-50%, -50%) rotate(360deg); }
+    }
+    .foto {
+    width: 250px;
+    border-radius: 20px;
+    box-shadow: 0 0 15px rgba(255,255,255,0.7);
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+}
+</style>
+</head>
+
+<body>
+
+    <!-- Nombre con brillo -->
+    <div class="center-name">Regina</div>
+
+    <!-- Texto moviéndose arriba -->
+    <div class="moving-text">
+        Hermosa · Encantadora · Única · Especial · Brillante · Adorable · Perfecta · Valiosa · Radiante · Maravillosa
+    </div>
+
+    <!-- Texto moviéndose abajo -->
+    <div class="moving-text2">
+        Te amo · Eres increíble · Eres mi alegría · Eres mi paz · Mi inspiración · Mi cariño · Mi cielo · Mi razón
+    </div>
+<div class="orbita">
+    <!-- Opciones: coloca más fotos si quieres -->
+    <img src="Screenshot_2025-10-23-19-34-03-710_com.zhiliaoapp.musically.jpg" class="foto" style="top:0; left:195px;">
+    <img src="Screenshot_2025-10-25-08-45-12-093_com.zhiliaoapp.musically.jpg" class="foto" style="top:195px; left:0;">
+    <img src="Screenshot_2025-10-25-10-37-04-800_com.zhiliaoapp.musically.jpg" class="foto" style="bottom:0; left:195px;">
+    <img src="Screenshot_2025-10-26-19-26-57-241_com.zhiliaoapp.musically.jpg" class="foto" style="top:195px; right:0;">
+</div>
+</body>
+</html>
